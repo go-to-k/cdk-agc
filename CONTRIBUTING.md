@@ -267,7 +267,7 @@ vp exec semantic-release --no-ci
 
 **`.github/workflows/ci.yml`** - Runs on PRs and pushes:
 
-- Lint & format check, build, unit tests, integration tests, coverage upload
+- Lint & format check, build, unit tests, integration tests (coverage is printed in the job log)
 
 ### Release (Automated Publishing)
 
