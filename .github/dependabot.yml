@@ -28,6 +28,11 @@ updates:
       prefix: "chore"
       prefix-development: "chore"
       include: "scope"
+    # @types/node tracks the minimum supported runtime (engines.node), not the
+    # newest Node.js; move its major together with engines.node.
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     groups:
       dev-dependencies:
         dependency-type: "development"
