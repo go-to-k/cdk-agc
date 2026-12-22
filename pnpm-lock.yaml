@@ -181,9 +181,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
-
 importers:
 
   .:
@@ -216,11 +213,8 @@ importers:
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
-      vite:
-        specifier: npm:@voidzero-dev/vite-plus-core@8.4.2000
-        version: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@22.19.10)(typescript@7.0.2)'
       vite-plus:
-        specifier: 1.10.0
+        specifier: ^1.10.0
         version: 1.10.0(@types/node@22.19.10)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(typescript@7.0.2)
 
   test-cdk:
