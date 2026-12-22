@@ -39,16 +39,16 @@
     "commander": "^15.1.0"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/git": "^10.0.1",
-    "@semantic-release/github": "^12.0.5",
-    "@types/node": "^22.10.5",
+    "@semantic-release/changelog": "^8.0.0",
+    "@semantic-release/exec": "^8.0.1",
+    "@semantic-release/git": "^12.0.0",
+    "@semantic-release/github": "^13.0.2",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "5.1.2",
-    "semantic-release": "^25.0.3",
+    "semantic-release": "^26.0.3",
     "typescript": "^7.0.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
-    "vite-plus": "1.10.0"
+    "vite-plus": "1.11.1"
   },
   "engines": {
     "node": ">=22.12.0"
