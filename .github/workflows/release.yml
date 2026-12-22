@@ -31,15 +31,15 @@ jobs:
 
       - uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
-          node-version: "24.24.0"
+          node-version: "26.15.0"
           # No dependency cache in the publishing job: a poisoned cache entry
           # would run with the npm OIDC token in reach.
           cache: false
 
-      - name: Use Node.js 24
+      - name: Use Node.js 26
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "24.24.0"
+          node-version: "26.15.0"
           registry-url: "https://registry.npmjs.org"
           package-manager-cache: false
 
